@@ -1,0 +1,17 @@
+{
+  "name": "whatsapp-master-bot",
+  "version": "4.0.0",
+  "description": "Advanced WhatsApp Telegram Bridge Bot",
+  "main": "whatsapp_master_bot.js",
+  "scripts": {
+    "start": "node whatsapp_master_bot.js"
+  },
+  "dependencies": {
+    "@whiskeysockets/baileys": "^6.6.0",
+    "telegraf": "^4.15.0",
+    "pino": "^8.17.0",
+    "qrcode-terminal": "^0.12.0",
+    "moment": "^2.29.4",
+    "axios": "^1.6.0"
+  }
+}
